@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Odimelinks Enterprises",
+  "description": "A cutting-edge real-time logistics tracking and management platform powered by Gemini AI, featuring live shipment monitoring, route optimization, and predictive analytics.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
